@@ -81,6 +81,8 @@ h3 { font-size: 1.1rem; font-weight: 600; line-height: 1.4; }
   border-radius: .3rem;
   background: white;
 }
+#timeline .entry { grid-template-columns: 5rem minmax(0, 1fr); }
+#timeline .entry img { width: 5rem; }
 .honors, #academicservices ul { padding-left: 1.45rem; }
 .honors span { margin-right: .7rem; font-variant-numeric: tabular-nums; }
 #academicservices ul { margin: .35rem 0 .85rem; }
