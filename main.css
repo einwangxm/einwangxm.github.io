@@ -64,7 +64,8 @@ h3 { font-size: 1.04rem; line-height: 1.4; }
 .honors, #academicservices ul { padding-left: 1.45rem; }
 .honors span { margin-right: .7rem; font-variant-numeric: tabular-nums; }
 #academicservices ul { margin: .35rem 0 .85rem; }
-footer { display: flex; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 1rem; color: var(--muted); font-size: .9rem; }
+footer { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--rule); padding-top: 1rem; color: var(--muted); font-size: .9rem; }
+footer a { flex: none; }
 .skip { position: fixed; top: -5rem; z-index: 5; padding: .5rem 1rem; background: white; }
 .skip:focus { top: .5rem; }
 @media (max-width: 62rem) {
